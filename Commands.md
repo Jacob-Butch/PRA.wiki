@@ -15,8 +15,36 @@
   - If lowiv and highiv are equal to eachother, all of the given pokemon's IVs would be equal to that number.
   - The command also fully supports any of the specs found at https://pixelmonmod.com/wiki/index.php?title=Pokemon_spec
     - The only thing is if you try and enter in your own IV spec in the specs, it will be overwritten by the command.
+- '/randomiv' can also be executed with its alias '/riv'
 
 ### Reroll
+'/reroll' Allows you to reroll the IVs of any pokemon in a player's party
+- The command has two base usages:
+  - '/reroll <player> <slot>' 
+  - '/reroll <player> <slot> <lowiv> <highiv>'
+-  The first usage just requires a player, and a slot number. 
+  - The slot number can be a number 1-6, or you can enter the world "random" for it to choose a random slot in the specified player's party
+  - The end result is the pokemon in the selected slot has their IVs randomized
+  - If the pokemon in the slot is a legendary, and the config legendRerollKeepIVs is set to true, then that legendary will still have at least 3 IVs that are 31 just like they would if they were caught in the wild.
+- The second usage works similar to the RandomIV command, where it requires a lowiv and a highiv to be entered.
+  - The selected pokemon's IVs will be randomized within the bounds of the two values that you give.
+  - Once again, if the pokemon is legendary and the config option is set to true, then the pokemon will maintain 3 IVs that are 31, along with 3 stats that are within the bounds that you give.
+- '/reroll' can also be executed with its alias '/rr'
+
+### ClearParty
+'/clearparty' allows you to be able to quickly wipe the pokemon in your own, or someone else's, party. This can be useful when you are testing something that requires you to need an open party, or someone has cheated in pokemon in the party somehow.
+- This command has a few different usages:
+  - '/clearparty [player]'
+  - '/clearparty <slot to keep>' 
+  - '/clearparty <player> <slot to keep>'
+- Using '/clearparty' without a specified player will just target yourself, otherwise it targets the specified player.
+  - This executing this command will require you to enter the command twice, as it will warn you that those pokemon will not be retrievable afterwards.
+- '/clearparty <slot to keep>' will target yourself, and will allow you to delete all of the pokemon in your party except for the pokemon in the selected slot (if there is one) so that you are not left with 0 pokemon in your party.
+- '/clearparty <player> <slot to keep>' does the same as the command above except it executes it on the specified player
+- '/clearparty' can also be executed with its alias '/cp'
+
+### 
+
 
 
 
