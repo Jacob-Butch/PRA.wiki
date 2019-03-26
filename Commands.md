@@ -43,7 +43,16 @@
 - '/clearparty <player> <slot to keep>' does the same as the command above except it executes it on the specified player
 - '/clearparty' can also be executed with its alias '/cp'
 
-### 
+### PokeCry
+'/pokecry' allows you to play the cry of a pokemon.
+- The command has one base usage:
+  - '/pokecry <player> <pokemon> [volume] [pitch] [gender]'
+    - The volume can be any number between 0 and 3.4
+    - The pitch can be any number between 0 and 2.0
+    - The gender is only required for certain pokemon that have a different cry depending on their gender.
+      - For example: Trapinch has a different cry whether it is male or female, so you would enter an f or m
+- If there is no sound outputted by the command, either the pokemon does not have a cry implemented in pixelmon yet, or it has gender specific cries.
+- '/pokecry' can also be executed with its alias '/cry'
 
 
 
