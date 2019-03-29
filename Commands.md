@@ -54,6 +54,17 @@
 - If there is no sound outputted by the command, either the pokemon does not have a cry implemented in pixelmon yet, or it has gender specific cries.
 - '/pokecry' can also be executed with its alias '/cry'
 
+### Release
+'/release' allows you to release pokemon from your party or your box with ease.
+- This command has a couple of uses:
+  - '/release [player] <partyslot>
+    - Only need to input a player name when targeting someone other than yourself.
+    - So to release slot 1 of your party is just '/release 1'
+  - '/release [player] <box> <slot in box>
+    - Once again only need a player name when targeting someone else.
+    - Each box has 30 slots, so release the last pokemon in box 1 would be '/release 1 30'
+- If you target a Legendary, or a shiny pokemon, with this command, you will be asked to confirm your choice by running the command over again. 
+
 
 
 
