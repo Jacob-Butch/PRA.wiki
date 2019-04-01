@@ -6,6 +6,7 @@ PRA adds in a few helpful commands that server Owners/Admins can use:
 - /reroll
 - /clearparty
 - /pokecry
+- /pokesound
 - /release
 
 Check out Commands page for a more detailed look at these!
