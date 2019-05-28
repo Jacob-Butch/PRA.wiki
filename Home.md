@@ -3,7 +3,7 @@ Welcome to the Pixelmon Reforged Additions wiki! PRA is a small sidemod to be us
 PRA adds in a few helpful commands that server Owners/Admins can use:
 - /pra <help | setconfig>
 - /randomiv
-- /reroll
+- /rerolliv
 - /clearparty
 - /pokecry
 - /pokesound
