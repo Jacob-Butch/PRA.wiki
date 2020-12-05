@@ -1,6 +1,7 @@
 # Commands That PRA Adds Into the Game
 ### PRA
 '/pra' Is the base command of the mod and has two arguments, with more subarguments.
+- Permission: pradditions.command.pra
 - '/pra help' gives a list of all of the commands that the mod adds in.
   - You can then do '/pra help < command>' to get the usage of a given command.
 - '/pra setConfig' only has one subargument at this time which is the only config available, legendRerollKeepIVs.
@@ -10,6 +11,7 @@
 
 ### RandomIV
 '/randomiv' Allows you to give a player a pokemon that has random IVs within a certain range.
+- Permission: pradditions.command.randomiv
 - Base usage of the command is '/randomiv < player> < pokemon> < lowiv> < highiv> [specs]'
   - How it works is by entering the lower IV value then the higher value as the range. So, if you were to do the command like '/randomiv < player> < pokemon> 0 10', it would give the specified player the specified pokemon with IVs between 0 and 10.
   - If lowiv and highiv are equal to eachother, all of the given pokemon's IVs would be equal to that number.
@@ -19,6 +21,7 @@
 
 ### RerollIV
 '/rerolliv' Allows you to reroll the IVs of any pokemon in a player's party
+- Permission: pradditions.command.reroll
 - The command has two base usages:
   - '/rerolliv < player> < slot>' 
   - '/rerolliv < player> < slot> < lowiv> < highiv>'
@@ -33,6 +36,7 @@
 
 ### ClearParty
 '/clearparty' allows you to be able to quickly wipe the pokemon in your own, or someone else's, party. This can be useful when you are testing something that requires you to need an open party, or someone has cheated in pokemon in the party somehow.
+- Permission: pradditions.command.clearparty
 - This command has a few different usages:
   - '/clearparty [player]'
   - '/clearparty < slot to keep>' 
@@ -45,6 +49,7 @@
 
 ### PokeCry
 '/pokecry' allows you to play the cry of a pokemon.
+- Permission: pradditions.command.pokecry
 - The command has one base usage:
   - '/pokecry < player> < pokemon> [volume] [pitch] [gender]'
     - The volume can be a number 0 or above.
@@ -56,6 +61,7 @@
 
 ### PokeSound
 '/pokesound' allows you to play various sounds added by the Pixelmon mod.
+- Permssion: pradditions.command.pokesound
 - The command has one base usage:
   - '/pokesound < player> < sound> [volume] [pitch]'
     - The volume can be a number 0 or above.
@@ -64,6 +70,7 @@
 
 ### Release
 '/release' allows you to release pokemon from your party or your box with ease.
+- Permission: pradditions.command.release base and pradditions.command.release.other to use on other players
 - This command has a couple of uses:
   - '/release [player] < partyslot>
     - Only need to input a player name when targeting someone other than yourself.
