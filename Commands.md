@@ -21,7 +21,7 @@
 
 ### RerollIV
 '/rerolliv' Allows you to reroll the IVs of any pokemon in a player's party
-- Permission: pradditions.command.reroll
+- Permission: pradditions.command.rerolliv
 - The command has two base usages:
   - '/rerolliv < player> < slot>' 
   - '/rerolliv < player> < slot> < lowiv> < highiv>'
